@@ -4,7 +4,9 @@
 
 **Phạm vi đợt này:** Màn 2 — Rừng Ngập Mặn, trọng tâm là tính năng đặc biệt *Đom đóm về & Cổng Rừng*.
 
-**Ngày kiểm thử:** 18/11/2026. **Cập nhật:** 20/11/2026 (biểu đồ xu hướng theo ngày, video bảng thống kê mới, giấy phép MIT cho mã nguồn) và 22/11/2026 (logo EcoHeroes trên web, chạy lại 20 bot, làm mới thư mục `Bot_AI_20_HS_ao/`).
+**Ngày kiểm thử:** 18/11/2026.
+
+**Cập nhật:** 20/11/2026 (biểu đồ xu hướng theo ngày, video bảng thống kê mới, giấy phép MIT cho mã nguồn) và 22/11/2026 (logo EcoHeroes trên web, chạy lại 20 bot, làm mới thư mục `Bot_AI_20_HS_ao/`).
 
 **Thành viên thực hiện:** Trần Nguyên Bá, Quách Gia Phước.
 
