@@ -16,7 +16,7 @@
     });
   }
 
-  var LOGO = '<a class="logo" href="index.html"><img src="assets/web/logo.png" alt="" width="42" height="42"><span>Hồi Sinh Xanh</span></a>';
+  var LOGO = '<a class="logo" href="index.html"><img src="assets/web/logo.png" alt="EcoHeroes" width="63" height="52"><span>Hồi Sinh Xanh</span></a>';
 
   function dungMenu() {
     var dau = document.getElementById('dau-trang');

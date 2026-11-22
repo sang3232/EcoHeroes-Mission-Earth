@@ -2,6 +2,7 @@
 
 Ngày kiểm thử: 18/11/2026. Cập nhật 20/11/2026: biểu đồ xu hướng trên bảng thống kê giáo viên đổi sang
 **theo ngày**, có video bảng thống kê mới; mã nguồn có giấy phép MIT (`LICENSE`).
+Cập nhật 22/11/2026: logo EcoHeroes trên web; chạy lại 20 bot, làm mới thư mục `Bot_AI_20_HS_ao/`.
 
 ## Cách đọc nhanh
 
@@ -13,7 +14,7 @@ Ngày kiểm thử: 18/11/2026. Cập nhật 20/11/2026: biểu đồ xu hướn
 | `User/Học sinh`, `User/Giáo viên` | Giao diện đăng nhập. |
 | `UX-UI/` | 11 ảnh giao diện desktop + mobile. |
 | `Result/` | `thong-ke-kiem-thu.xlsx` (6 sheet), báo cáo kết quả, biên bản nghiệm thu. |
-| `Bot_AI_20_HS_ao/` | Kiểm thử tính đúng đắn số liệu trên web bằng **20 học sinh ảo (bot) do AI tạo** — ảnh, file Excel/PDF web xuất ra, kết quả chạy (bản 18/11, biểu đồ còn theo tuần). |
+| `Bot_AI_20_HS_ao/` | Kiểm thử tính đúng đắn số liệu trên web bằng **20 học sinh ảo (bot) do AI tạo** — ảnh, file Excel/PDF web xuất ra, kết quả chạy (chạy lại 22/11/2026, biểu đồ theo ngày). |
 
 ## Tính xác thực
 

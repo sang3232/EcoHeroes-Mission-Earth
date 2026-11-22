@@ -4,7 +4,7 @@
 
 **Phạm vi đợt này:** Màn 2 — Rừng Ngập Mặn, trọng tâm là tính năng đặc biệt *Đom đóm về & Cổng Rừng*.
 
-**Ngày kiểm thử:** 18/11/2026. **Cập nhật:** 20/11/2026 (biểu đồ xu hướng theo ngày, video bảng thống kê mới, giấy phép MIT cho mã nguồn).
+**Ngày kiểm thử:** 18/11/2026. **Cập nhật:** 20/11/2026 (biểu đồ xu hướng theo ngày, video bảng thống kê mới, giấy phép MIT cho mã nguồn) và 22/11/2026 (logo EcoHeroes trên web, chạy lại 20 bot, làm mới thư mục `Bot_AI_20_HS_ao/`).
 
 **Thành viên thực hiện:** Trần Nguyên Bá, Quách Gia Phước.
 
@@ -16,8 +16,8 @@
 |---|---|
 | Quy trình 5 bước Màn 2 (B1–B5) | **Đạt 5/5** |
 | Kiểm thử hồi quy tự động (quests, đường đi, puzzle M2, đăng nhập/đăng ký) | **Đạt 4/4** |
-| Tính đúng đắn số liệu trên web — **20 bot kiểm thử** | **Đạt** (712 phép so khớp + 55 kiểm tra trên web thật, 0 lỗi — mục 7) |
-| Biểu đồ xu hướng **theo ngày** trên bảng thống kê giáo viên (cập nhật 20/11/2026) | **Đạt** (29 ngày, từng điểm khớp — mục 7.1) |
+| Tính đúng đắn số liệu trên web — **20 bot kiểm thử** | **Đạt** (715 phép so khớp + 55 kiểm tra trên web thật, 0 lỗi — mục 7) |
+| Biểu đồ xu hướng **theo ngày** trên bảng thống kê giáo viên (cập nhật 20/11/2026) | **Đạt** (30 ngày, từng điểm khớp — mục 7.1) |
 | Video tính năng đặc biệt (đom đóm + cổng rừng) | **Đạt** (1:13, đúng 1–3 phút) |
 | Video quy trình kiểm thử | **Đạt** (26s, đúng 10–30 giây) |
 | Video bảng thống kê mới, 20 bot (20/11/2026) | **Đạt** (17,9 giây, 5 bước — mục 7.1) |
@@ -119,7 +119,7 @@ Cổng chỉ mở sau khi cảnh đom đóm ở Cửa Rừng chạy xong. Ngư�
 | `node kiem_tra/m2_puzzle.js` | Cống nước + Đom đóm + Cổng Rừng | “Cống nước: 300 lần xáo đều giải được… Cổng Rừng giải được ở cả hai bước. Không có lỗi.” | Đạt |
 | `node kiem_tra/thu_trong_trang.js` | Bảng trồng cây | `ReferenceError: window is not defined` | Không chạy được (lỗi có sẵn từ trước — tệp này cần môi trường trình duyệt, không liên quan thay đổi cổng rừng) |
 | `node kiem_tra/tai_khoan.js` | Đăng nhập HS, đăng ký GV, quên / đổi mật khẩu, đăng xuất | 25/25 ✓ — “Đăng nhập / đăng ký chạy đúng. Không có lỗi.” | Đạt |
-| `node kiem_tra/bot_lop_hoc.js` | Số liệu web với **20 bot AI** | “Tổng: 712 phép so khớp, 0 sai lệch.” (20/11/2026; lần 18/11 là 633, thêm so khớp theo ngày và trường hợp biên) | Đạt |
+| `node kiem_tra/bot_lop_hoc.js` | Số liệu web với **20 bot AI** | “Tổng: 715 phép so khớp, 0 sai lệch.” (22/11/2026; lần 18/11 là 633 khi biểu đồ còn theo tuần, nay có thêm so khớp theo ngày và trường hợp biên) | Đạt |
 | `node kiem_tra/bot_lop_hoc_web.mjs` | Trang web thật với **20 bot AI** | “Tổng: 55 kiểm tra Đạt, 0 không Đạt.” | Đạt |
 
 Ngoài ra `node --check` đã chạy sạch trên cả 6 tệp thay đổi của commit `d69fa01`.
@@ -145,11 +145,11 @@ Ngoài ra `node --check` đã chạy sạch trên cả 6 tệp thay đổi của
    chỉ máy chủ Supabase được thay bằng cơ sở dữ liệu giả trong máy. Mọi yêu cầu tới Supabase thật bị chặn
    và đếm: **0 yêu cầu**.
 
-**Kết quả** (chạy 18/11/2026, chạy lại 20/11/2026 sau khi đổi biểu đồ theo ngày; Edge 157.0.4341.60 (headless))
+**Kết quả** (chạy 18/11/2026; chạy lại 20/11 và 22/11/2026 sau khi đổi biểu đồ theo ngày; Edge 157.0.4341.60 (headless))
 
 | Kiểm tra | Kết quả |
 |---|---|
-| Số liệu web so với số bot tự đếm (xu hướng theo ngày, món hay nhầm) | 712 phép so khớp, 0 sai lệch (lần 18/11, biểu đồ theo tuần: 633) |
+| Số liệu web so với số bot tự đếm (xu hướng theo ngày, món hay nhầm) | 715 phép so khớp, 0 sai lệch (lần 18/11, biểu đồ theo tuần: 633) |
 | Bot gửi kết quả bằng `js/web/dong_bo.js` | 18 bot gửi đủ 468/468 kết quả; gửi lại không bị trùng; các kết quả khác trên cùng máy không bị gửi nhầm |
 | Trang Thống kê của từng học sinh | 18 trang × 7 ô số khớp |
 | Tên lớp không bị lặp “Lớp Lớp” (trang học sinh, tab Lớp học) — sau khi sửa UX-7 | Đạt |
@@ -197,8 +197,10 @@ ngày lớp chơi gần nhất; ngày không ai chơi để trống, rê chuột
 rê chuột trên biểu đồ theo ngày → món rác hay nhầm → bảng từng học sinh và nút xuất Excel/PDF. Dải chữ đỏ ở đáy
 khung hình ghi rõ dữ liệu là của 20 học sinh ảo (bot). Ảnh tĩnh: `Test/images/06_bang_thong_ke_theo_ngay_20_bot_ai.png`.
 
-> Thư mục `Bot_AI_20_HS_ao/` giữ nguyên bản ngày 18/11/2026 (biểu đồ còn theo tuần, 633 phép so khớp).
-> Kết quả cho biểu đồ theo ngày là video và ảnh mới trong `Test/` nêu trên.
+> **22/11/2026:** chạy lại toàn bộ và làm mới thư mục `Bot_AI_20_HS_ao/`: 715 phép so khớp, 0 sai lệch;
+> 55/55 trên web thật; biểu đồ theo ngày đủ 30 ngày (dữ liệu bot tính lùi từ ngày chạy nên số ngày có thể là 29 hoặc 30).
+> Ảnh trong thư mục có biểu đồ theo ngày và logo EcoHeroes mới. File Excel/PDF trong thư mục là đúng bản web xuất ra,
+> không sửa tay (bản 20/11 có 2 nhãn ở sheet “Tổng hợp” bị sửa tay, nay đã thay bằng bản web xuất).
 
 ---
 
@@ -270,7 +272,7 @@ Minh chứng kiểm thử/
 │   ├── Học sinh/01_dang_nhap_hoc_sinh.png   (màn đăng nhập — Chưa có tài khoản thật)
 │   └── Giáo viên/01_dang_nhap_giao_vien.png (màn đăng nhập — Chưa có tài khoản thật)
 ├── UX-UI/01..11_*.png             (11 màn desktop + mobile)
-├── Bot_AI_20_HS_ao/              (kiểm thử số liệu web bằng 20 bot AI, bản 18/11)
+├── Bot_AI_20_HS_ao/              (kiểm thử số liệu web bằng 20 bot AI, chạy lại 22/11/2026)
 │   ├── gv_tab_lop_hoc.png, gv_tab_phan_tich.png, hs_ao_10_trang_thong_ke.png, hs_bot_khong_choi.png
 │   ├── xuat_tu_web_bao_cao_lop_20_bot.xlsx/.pdf   (file web xuất ra với dữ liệu bot)
 │   ├── du_lieu_20_bot.json        (dữ liệu bot)

@@ -2,7 +2,7 @@
 
 **Sản phẩm:** Hồi Sinh Xanh (EcoHeroes) — bản web
 **Đợt kiểm thử:** Màn 2 · Rừng Ngập Mặn · tính năng Đom đóm về & Cổng Rừng
-**Ngày:** 18/11/2026, cập nhật 20/11/2026 (biểu đồ theo ngày) · **Commit:** `d69fa01` · **Môi trường:** Edge 157.0.4341.60 (headless), Windows 11 Pro
+**Ngày:** 18/11/2026, cập nhật 20/11/2026 (biểu đồ theo ngày) và 22/11/2026 (logo EcoHeroes, chạy lại 20 bot) · **Commit:** `d69fa01` · **Môi trường:** Edge 157.0.4341.60 (headless), Windows 11 Pro
 
 ## 1. Kết quả
 
@@ -11,7 +11,7 @@
 | 5 bước quy trình Màn 2 | **ĐẠT 5/5** | `Test/images/01..05`, `Test/video/quy-trinh-kiem-thu-man-2.webm` |
 | Tính năng đặc biệt (đom đóm + cổng) | **ĐẠT** | `Test/video/tinh-nang-dac-biet-dom-dom-cong-rung.webm` |
 | Hồi quy quests / đường đi / puzzle / đăng nhập–đăng ký | **ĐẠT 4/4** | `Result/thong-ke-kiem-thu.xlsx` sheet “Test cases” |
-| Tính đúng đắn số liệu web — **20 bot do AI tạo, không phải HS thật** | **ĐẠT** (712 phép so khớp, 55 kiểm tra trên web thật, 0 lỗi) | `Bot_AI_20_HS_ao/` (bản 18/11), sheet “Kiem thu 20 bot AI” |
+| Tính đúng đắn số liệu web — **20 bot do AI tạo, không phải HS thật** | **ĐẠT** (715 phép so khớp, 55 kiểm tra trên web thật, 0 lỗi) | `Bot_AI_20_HS_ao/` (chạy lại 22/11/2026), sheet “Kiem thu 20 bot AI” |
 | Biểu đồ xu hướng **theo ngày** trên bảng thống kê giáo viên (20/11/2026) — 20 bot AI | **ĐẠT** (29 ngày, từng điểm khớp) | `Test/video/bang-thong-ke-theo-ngay-20-bot-ai.mp4`, `Test/images/06_bang_thong_ke_theo_ngay_20_bot_ai.png` |
 | UX/UI 11 màn | **ĐẠT** (7 quan sát, 4 đề xuất cải thiện) | `UX-UI/`, `Bao_cao/Bao_cao_kiem_thu.md` mục 8 |
 | Số liệu lớp học thực tế | **Đang thực hiện** | Cần có người dùng thật |

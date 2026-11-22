@@ -33,12 +33,13 @@ Hạt giống 2027 · 468 sự kiện · 18 ảnh chụp tiến độ · 18 ô t
   ✓ Điểm Flashcard TB: 73%
   ✓ Tỉ lệ trồng cây TB: 52%
   ✓ Món hay nhầm: Túi nilon bẩn (40), Lá khô (36), Vỏ chuối (31), Báo cũ (29)…
-  ✓ Xu hướng 5 tuần: 10-19 78% · 10-26 66% · 11-02 52% · 11-09 60% · 11-16 64%
+  ✓ Xu hướng 30 ngày (27 ngày có người chơi): 2026-10-24 → 2026-11-22
 
 3) Trường hợp biên
   ✓ Lớp rỗng và bot không chơi cho "—" (null), không chia cho 0
   ✓ Sự kiện tới không theo thứ tự thời gian vẫn tính đúng
+  ✓ Biểu đồ theo ngày: tối đa 30 ngày liền nhau, ngày không chơi để trống
 
-Tổng: 633 phép so khớp, 0 sai lệch.
+Tổng: 715 phép so khớp, 0 sai lệch.
 Số liệu web tính ra khớp hoàn toàn với số bot tự đếm. Không có lỗi.
 Đã ghi Minh chứng kiểm thử\Bot_AI_20_HS_ao\du_lieu_20_bot.json
