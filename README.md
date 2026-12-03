@@ -2,7 +2,7 @@
 
 ![Hồi Sinh Xanh: Mầm sống cuối cùng](assets/web/readme_bia.jpg)
 
-Hồi Sinh Xanh là game hành động 2D giáo dục môi trường cho học sinh 12–18 tuổi, miễn phí, chơi ngay trên trình duyệt. Người chơi vào vai **Mầm**, Vệ Binh Xanh cuối cùng, dọn rác, phân loại rác đúng theo Luật Bảo vệ môi trường 2020 và trồng lại rừng ngập mặn để hồi sinh thế giới. Đi kèm game là trang web cho cả lớp: ôn tập bằng Flashcard, thống kê tiến bộ cho học sinh, bảng số liệu và AI tóm tắt cho giáo viên.
+Hồi Sinh Xanh là game hành động 2D giáo dục môi trường cho học sinh THCS và THPT trên trình duyệt. Người chơi sẽ nhập vai **Mầm** để giải cứu thế giới đang bị ô nhiễm. Đây là website hỗ trợ ôn tập bằng Flashcard, thống kê tiến bộ cho học sinh, bảng số liệu và AI tóm tắt cho giáo viên.
 
 Website: [https://sang3232.github.io/EcoHeroes-Mission-Earth/](https://sang3232.github.io/EcoHeroes-Mission-Earth/)
 
@@ -25,13 +25,13 @@ Cách cài đặt và chạy: xem mục [Cài đặt](#cài-đặt). Nguồn tha
 |---|---|---|
 | Lê Thanh Sang | Trưởng nhóm | Main Developer (Front-end) |
 | Trần Nguyên Bá | Thành viên | Developer (Back-end) |
-| Quách Gia Phước | Thành viên | Designer + Content + Reporter |
+| Quách Gia Phước | Thành viên | Content + UX/UI |
 
 ## Bối cảnh vấn đề
 
-Mỗi năm Việt Nam thải ra khoảng 3,1 triệu tấn rác nhựa, ít nhất 10% trôi ra biển. Trên thế giới, chỉ khoảng 9% lượng nhựa từng được sản xuất đã được tái chế. Rừng ngập mặn, lá chắn của bờ biển, đã mất khoảng 60% diện tích so với thập niên 1940. Nguồn của các số liệu này ở mục [Cơ sở nghiên cứu](#cơ-sở-nghiên-cứu-tóm-tắt).
+Mỗi năm Việt Nam thải ra khoảng 3,1 triệu tấn rác nhựa, ít nhất 10% trôi ra biển. Trên thế giới, chỉ khoảng 9% lượng nhựa từng được sản xuất đã được tái chế. Đặc biệt, ở rừng ngập mặn đã mất khoảng 60% diện tích so với năm 1940. Nguồn của các số liệu này ở mục [Cơ sở nghiên cứu](#cơ-sở-nghiên-cứu-tóm-tắt).
 
-Luật Bảo vệ môi trường 2020 (Điều 75) yêu cầu hộ gia đình, cá nhân phân loại chất thải rắn sinh hoạt thành ba nhóm, và năm 2023 Bộ Tài nguyên và Môi trường đã ban hành hướng dẫn kỹ thuật chi tiết. Học sinh nghe về ô nhiễm rất nhiều qua tiết học, áp phích, buổi nói chuyện, nhưng ít khi được thực hành: một món rác cụ thể thuộc nhóm nào, vì sao hộp xốp dính dầu không bỏ vào thùng tái chế, vì sao phải trồng lại rừng. Hồi Sinh Xanh đưa những quyết định đó vào game để học sinh tự làm, làm sai thì được giải thích ngay.
+Luật Bảo vệ môi trường 2020 (Điều 75) yêu cầu hộ gia đình, cá nhân phân loại chất thải rắn sinh hoạt thành ba nhóm, và năm 2023 Bộ Tài nguyên và Môi trường đã ban hành hướng dẫn kỹ thuật chi tiết. Trên thực tế, học sinh nghe về các vấn đề ô nhiễm môi rất nhiều qua tiết học, áp phích, buổi nói chuyện, nhưng lại ít khi được thực hành. Qua đó, chúng em đã thiết kế website Hồi Sinh Xanh để học sinh học tập và thực hành tiếp cận với các giải pháp giải quyết vấn đề hiệu quả, an toàn và bền vững.
 
 ## Mục tiêu
 
@@ -40,17 +40,14 @@ Luật Bảo vệ môi trường 2020 (Điều 75) yêu cầu hộ gia đình, c
 - Tạo động lực bằng phản hồi trực quan: dọn rác thì cảnh vật sáng lên, loài vật trở về, người chơi thấy ngay kết quả việc mình làm.
 - Cho giáo viên số liệu định lượng (độ chính xác phân loại, món hay nhầm, tiến bộ theo ngày) và bản tóm tắt AI để chọn nội dung ôn tập và thảo luận cho tiết sau.
 
-Định vị ngắn gọn của sản phẩm: **Game hành động giúp học sinh học bảo vệ môi trường bằng cách tự tay làm, kèm số liệu học tập cho giáo viên.**
-
 ## Phạm vi và nguyên tắc sử dụng
 
-Hồi Sinh Xanh là công cụ hỗ trợ giáo dục môi trường, không phải bài kiểm tra hay công cụ đánh giá năng lực. Các chỉ số trên trang Thống kê phản ánh việc chơi game, không dùng để xếp loại, gán nhãn hay kỷ luật học sinh.
+Hồi Sinh Xanh là công cụ hỗ trợ giáo dục môi trường, không phải bài kiểm tra hay công cụ đánh giá năng lực. Các chỉ số trên trang Thống kê phản ánh quá trình tương tác trò chơi, không dùng để xếp loại hay kỷ luật học sinh.
 
-- Minigame phân loại rác giữ nguyên ở mọi mức độ khó, để số liệu học tập so sánh được giữa các học sinh.
+- Minigame phân loại rác giữ nguyên ở mọi mức độ từ dễ đến khó, để số liệu học tập so sánh được giữa các học sinh.
 - Học sinh không cần email: giáo viên dán danh sách tên, hệ thống tạo tài khoản và in phiếu đăng nhập bằng mã lớp.
 - Khi giáo viên dùng AI tóm tắt, tên học sinh được đổi thành mã (HS01, HS02…) trước khi gửi đi.
-- Không đăng nhập vẫn chơi được đầy đủ; khi đó tiến trình chỉ lưu trên máy.
-- Nội dung phân loại rác bám theo Luật Bảo vệ môi trường 2020 và Công văn 9368/BTNMT-KSONMT (2023). Theo Luật, Ủy ban nhân dân cấp tỉnh quyết định việc phân loại cụ thể nhóm rác thải khác, nên khi dạy cần đối chiếu thêm quy định của địa phương.
+- Nội dung phân loại rác bám theo Luật Bảo vệ môi trường 2020 và Công văn 9368/BTNMT-KSONMT (2023).
 
 ## Tổng quan sản phẩm
 
@@ -63,8 +60,8 @@ Phiên bản hiện tại gồm:
 - **Trang Giới thiệu** (`index.html`): kéo Mầm để bãi biển hồi sinh, câu chuyện mở đầu, số liệu thật, thử phân loại vài món, phần dành cho giáo viên, truyện tranh 24 trang "Mầm sống cuối cùng".
 - **Ôn tập Flashcard** (`on-tap.html`): lật thẻ và bài kiểm tra 10 câu, câu hỏi lấy từ dữ liệu game.
 - **Thống kê và lớp học** (`thong-ke.html`, `dang-nhap.html`): học sinh xem tiến bộ của mình so với trung bình lớp; giáo viên tạo lớp, phát tài khoản, xem phân tích, nhận AI tóm tắt và xuất báo cáo Excel hoặc PDF.
-- **Tiến trình riêng từng tài khoản**: mỗi tài khoản, và cả chế độ khách, có save riêng; mã save chỉ nhập lại được vào đúng tài khoản đã xuất.
-- Chạy trên trình duyệt máy tính và điện thoại (xoay ngang, nút cảm ứng tự hiện), hỗ trợ tay cầm. Game chạy được cả khi không có mạng.
+- **Tiến trình riêng từng tài khoản**: mỗi tài khoản và cả chế độ khách, có save riêng; mã save chỉ nhập lại được vào đúng tài khoản đã xuất.
+- Chạy trên trình duyệt máy tính và điện thoại.
 
 ### Phân loại rác trong game
 
@@ -86,11 +83,11 @@ Bã cà phê và lá khô làm vườn xếp vào rác thải khác theo hướn
 | Món cả lớp hay nhầm | Các món rác bị bỏ sai thùng nhiều lần nhất, xếp từ nhiều tới ít |
 | Xu hướng theo ngày | Độ chính xác minigame và điểm Flashcard của lớp qua từng ngày: tối đa 30 ngày liền nhau, tính tới ngày lớp chơi gần nhất; ngày không ai chơi để trống |
 
-Các chỉ số này phản ánh lựa chọn trong game, không phải thang đo năng lực chuẩn hoá.
+Các chỉ số này phản ánh lựa chọn trong game, không phải thang đo đánh giá học sinh.
 
 ### Mức độ khó
 
-Chọn khi bắt đầu ván mới, đổi lại lúc nào cũng được trong Cài đặt (Esc → Cài đặt). Minigame giữ nguyên ở mọi mức.
+Chọn khi bắt đầu ván mới và có thể thay đổi trong Cài đặt (Esc → Cài đặt). Minigame giữ nguyên ở mọi mức.
 
 | Mức | Thay đổi | Tự đánh |
 | --- | --- | --- |
@@ -104,13 +101,11 @@ Tự đánh: Mầm tự quay về phía vật gây hại gần nhất (quái, bo
 
 ## Cơ sở nghiên cứu (tóm tắt)
 
-Diễn giải chi tiết nằm trong báo cáo dự án. Dưới đây là các nguồn chính, mỗi nguồn một dòng, kèm loại nguồn. Số trích dẫn lấy theo Crossref (tháng 11/2026), thường thấp hơn số trên Google Scholar.
+Dưới đây là các nguồn chính, mỗi nguồn một dòng, kèm loại nguồn. Số trích dẫn lấy theo Crossref (tháng 11/2026), thường thấp hơn số trên Google Scholar.
 
 - [Ngân hàng Thế giới (2022), "A roadmap to stop single-use plastic pollution in Vietnam"](https://www.worldbank.org/en/news/press-release/2022/07/25/a-roadmap-to-stop-single-use-plastic-pollution-in-vietnam) — tổ chức quốc tế (khảo sát làm theo đề nghị của Chính phủ Việt Nam): mỗi năm Việt Nam thải ra đất liền khoảng 3,1 triệu tấn rác nhựa, ít nhất 10% trôi ra biển; nếu không thay đổi, lượng rò rỉ có thể tăng hơn gấp đôi vào năm 2030.
 - [Jambeck et al. (2015), "Plastic waste inputs from land into the ocean"](https://doi.org/10.1126/science.1260352) — tạp chí khoa học (Science, rất nổi tiếng, 11.000+ trích dẫn): năm 2010 có khoảng 4,8–12,7 triệu tấn nhựa từ đất liền đổ ra biển; Việt Nam nằm trong năm nước có nhiều rác nhựa không được quản lý đúng nhất.
 - [Geyer, Jambeck & Law (2017), "Production, use, and fate of all plastics ever made"](https://doi.org/10.1126/sciadv.1700782) — tạp chí khoa học (Science Advances, rất nổi tiếng, 17.000+ trích dẫn): tính đến năm 2015, chỉ khoảng 9% rác nhựa từng thải ra được tái chế, 12% bị đốt, 79% nằm ở bãi chôn lấp hoặc ngoài môi trường.
-- [Saigoneer, "Vietnam has lost 60% of its mangrove forests over the last 70 years"](https://saigoneer.com/vietnam-news/2967-vietnam-has-lost-60-of-its-mangrove-forests-over-the-last-70-years) — báo chí dẫn số liệu Bộ NN&PTNT: rừng ngập mặn Việt Nam giảm từ 408.500 ha năm 1943 còn 168.688 ha năm 2013, tức mất gần 60%.
-- [FAO, "Status and trends in mangrove area extent worldwide", mục Việt Nam](https://www.fao.org/4/J1533E/J1533E63.htm) — tổ chức Liên Hợp Quốc (tài liệu đánh giá tài nguyên rừng của FAO): bảng diện tích rừng ngập mặn Việt Nam qua các năm, mốc năm 1943 khoảng 400.000 ha.
 - [Menéndez et al. (2020), "The Global Flood Protection Benefits of Mangroves"](https://doi.org/10.1038/s41598-020-61136-6) — tạp chí khoa học (Scientific Reports, đọc miễn phí, 450+ trích dẫn): rừng ngập mặn giúp tránh hơn 65 tỉ USD thiệt hại do lũ mỗi năm và che chắn cho hơn 15 triệu người. Đây là ý "lá chắn của bờ biển" trong game và video.
 - [Luật Bảo vệ môi trường số 72/2020/QH14](https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx), Điều 75 — văn bản luật (Quốc hội): hộ gia đình, cá nhân phân loại chất thải rắn sinh hoạt thành ba nhóm: chất thải có khả năng tái sử dụng, tái chế; chất thải thực phẩm; chất thải rắn sinh hoạt khác.
 - [Công văn 9368/BTNMT-KSONMT (02/11/2023) kèm Hướng dẫn kỹ thuật về phân loại chất thải rắn sinh hoạt](https://cdn.thuvienphapluat.vn/uploads/danluatfile/2023/11/08/cong-van-9368-btnmt-kson-2023-ve-phan-loai-chat-thai-ran-sinh-hoat.pdf) — văn bản hướng dẫn của Bộ Tài nguyên và Môi trường: nêu cụ thể từng loại rác thuộc nhóm nào. Game và Flashcard dùng hướng dẫn này để chấm đúng sai.
@@ -123,7 +118,6 @@ Diễn giải chi tiết nằm trong báo cáo dự án. Dưới đây là các 
 
 ### Học bằng làm, phản hồi ngay và ôn lại (các cơ chế trong game và web)
 
-- [Freeman et al. (2014), "Active learning increases student performance in science, engineering, and mathematics"](https://doi.org/10.1073/pnas.1319030111) — tạp chí khoa học (PNAS, rất nổi tiếng, 7.400+ trích dẫn): tổng hợp 225 nghiên cứu ở các môn khoa học, kỹ thuật: học chủ động nâng điểm thi khoảng 6%, còn người chỉ nghe giảng có nguy cơ trượt cao gấp 1,5 lần.
 - [Hattie & Timperley (2007), "The Power of Feedback"](https://doi.org/10.3102/003465430298487) — tạp chí khoa học (Review of Educational Research, rất nổi tiếng, 10.000+ trích dẫn): phản hồi là một trong những yếu tố tác động mạnh nhất tới việc học, nhất là phản hồi cụ thể về việc vừa làm và cách làm đúng. Trong game, ném rác sai thùng thì rác bật ra kèm lời giải thích.
 - [Luo, Zelenika & Zhao (2019), "Providing immediate feedback improves recycling and composting accuracy"](https://doi.org/10.1016/j.jenvman.2018.11.061) — tạp chí khoa học (Journal of Environmental Management, Đại học British Columbia; nguồn gần Cổng Phân Loại nhất): người chơi game phân loại rác có phản hồi sau mỗi lượt phân loại đúng hơn, kể cả khi đã tắt phản hồi, và vẫn giữ được sau một tuần; khi thử ở ký túc xá, rác hữu cơ thu được tăng còn rác bỏ lẫn giảm.
 - [Roediger & Karpicke (2006), "Test-Enhanced Learning"](https://doi.org/10.1111/j.1467-9280.2006.01693.x) — tạp chí khoa học (Psychological Science, rất nổi tiếng, 2.300+ trích dẫn): tự kiểm tra để gợi nhớ giúp nhớ lâu hơn đọc đi đọc lại. Đây là lý do có Flashcard và bài kiểm tra 10 câu.
@@ -155,7 +149,7 @@ Diễn giải chi tiết nằm trong báo cáo dự án. Dưới đây là các 
 
 ## Hệ thống AI và nguyên tắc an toàn
 
-Hồi Sinh Xanh chỉ dùng AI ở một chỗ: bản tóm tắt lớp học cho giáo viên trên trang Thống kê. Học sinh không trò chuyện với AI.
+Hồi Sinh Xanh chỉ dùng AI để tạo bản tóm tắt lớp học cho giáo viên trên trang Thống kê. Học sinh không trò chuyện với AI.
 
 ### AI tóm tắt cho giáo viên
 
@@ -206,9 +200,9 @@ Thư viện mã nguồn mở dùng trên web: [Supabase JS](https://github.com/s
 ## Cài đặt
 
 Chọn cách phù hợp:
-- chỉ chơi thì làm cách 1 hoặc 2;
-- muốn chạy hay sửa mã trên máy thì làm cách 3;
-- giáo viên muốn dùng tài khoản lớp học thì làm thêm cách 4.
+- Cách 1, 2: Chỉ chơi;
+- Cách 3: Chạy và sửa mã trực tiếp;
+- Cách 4: Giáo viên muốn dùng tài khoản lớp học.
 
 ### 1) Chơi ngay trên trình duyệt
 
@@ -376,87 +370,36 @@ Chọn bộ phím trong **Cài đặt → Điều khiển**: hai bộ sẵn (b�
 
 **Hướng dẫn trong game:** bảng nhỏ giữa phía trên màn hình dạy từng thao tác ngay lúc chơi: chạy, nhảy, nhảy cao, ngồi Trạm, chém, chém lên, giải cứu tinh linh. Phím hiện đúng theo thiết bị đang dùng (bàn phím/chuột, tay cầm, cảm ứng), làm đúng thì tự qua bước, có mũi tên chỉ chỗ cần tới. Trên điện thoại, nút cần bấm sáng lên. Các mẹo khác hiện khi gặp tình huống lần đầu: thấy quái, thấy đống rác, đủ năng lượng để hồi máu, có tinh linh mới, lần đầu nhảy trên gai, có ná, lần đầu chém vào giáp boss, boss sơ hở, túi / lưới bay tới (phản đòn), boss lao tới (lướt né)... Tắt hoặc xem lại từ đầu trong **Cài đặt**.
 
-## Có gì trong Màn 1
-
-- **13 phòng nối nhau**, ban đầu tối nhất. Phá đống rác, giải cứu tinh linh và trồng cây thì bãi biển sáng dần. Hạ boss thì bình minh lên. Phòng boss luôn tối.
-- **4 tinh linh mở đường**:
-  - Hoa Sen: hồi máu.
-  - Gió: lướt qua vực gai.
-  - Gấu Rừng: đập vỡ nền rác nứt.
-  - Tái Chế: hút nguyên liệu.
-- **Trạm Tái Chế** (giống ghế ngồi trong Hollow Knight): lưu game, hồi máu, đổi bùa, chế đồ ở Xưởng, nâng cấp Vợt ở Bàn lọc, tìm công thức bí ẩn ở Bàn thí nghiệm.
-- **Công cụ mở khu ẩn:** Kính Lúp đi xuyên tường giả, Xuồng Phao đi trên nước độc tới Đảo Rác.
-- **Ná Tái Chế** (chế ở Xưởng từ ống nhựa, dây thừng, lon nhôm): vũ khí tầm xa, bắn miễn phí, mỗi phát chờ chừng 1 giây, mạnh bằng một nhát chém. Giữ nút bắn để ngắm, bắn được mọi hướng: hạt bay vòng cung, chấm sáng vẽ trước đường bay và khoanh chỗ hạt sẽ chạm (khoanh đỏ là trúng quái); giữ càng lâu (tới 0,6 giây) thì bắn càng mạnh, càng xa. Chọc quái từ xa, cắt lưới ma giăng, phá túi / lưới boss ném tới, đập đống rác. Bắn trúng được chừng nửa năng lượng so với chém (quái 5, chém được 11; giáp boss 1, chém được 3), nên chém vẫn là cách nạp năng lượng chính. Quái, đống rác bị ná phá thì nguyên liệu rơi ra tự bay về Mầm, kể cả khi rơi bên kia vực hay xuống nước. Quái con do boss gọi ra thì không rơi gì, dù hạ bằng chém hay bắn.
-- **Giải đố:**
-  - Cổng Phân Loại: phân loại rác theo Luật Bảo vệ môi trường 2020 và hướng dẫn kỹ thuật 2023 của Bộ Tài nguyên và Môi trường (xem mục "Phân loại rác trong game").
-  - Lều bỏ hoang: nhặt rác rồi ném vào đúng thùng.
-- **Quái:** Chai Lăn, Slime Nilon, Cua Lon (vỏ đỡ đòn phía trước), Lưới Ma. Mini-boss Cua Lon Khổng Lồ, boss Vua Túi Nilon 2 pha (cách đánh xem mục "Đánh boss").
-- **4 Mảnh Lá** giấu trong các phòng, đủ 4 mảnh thì thêm 1 lá máu. Có Nhật ký, Sách Đỏ, thẻ "Bạn có biết?".
-- **Sổ quái vật** (menu → Sổ → Quái vật): quái lọt vào màn hình lần đầu thì ghi tên và bóng đen; hạ lần đầu thì mở hình động, mô tả và cách đánh; hạ đủ số lần (3 với quái thường, 1 với boss) thì mở thẻ kiến thức về loại rác làm ra nó. Boss diễn lần lượt từng động tác trong sổ.
-- **Trồng cây** ở phòng đã sạch, đủ điều kiện thì Còng gió và Rùa biển quay về.
-
 ## Cốt truyện và cảnh truyện
 
-Lời thoại theo kịch bản `Hoi_Sinh_Xanh_Kich_Ban.docx`, giữ nguyên tắc của kịch bản: không giảng đạo lý, nhân vật nào cũng có lý do của mình, kể cả boss.
+Lời thoại theo kịch bản `Hoi_Sinh_Xanh_Kich_Ban.docx`, giữ nguyên tắc của kịch bản.
 
 - **Khung lời thoại** có chân dung nhân vật (cắt từ ảnh Qwen), tên, chữ hiện dần; tự đưa lên phía trên khi sẽ che mất Mầm hoặc chỗ camera đang nhìn. Có lời dẫn trên nền đen, thẻ tên màn, viền điện ảnh, camera lia tới chỗ cần xem, bong bóng thoại trên đầu boss giữa trận.
 - **Qua lời**: Chém, Nhảy, E, bấm chuột hoặc chạm màn hình. **Bỏ qua cả cảnh**: Esc, Start hoặc ☰. Mỗi cảnh chỉ chạy một lần trong một save.
-- **Màn 1**: mở đầu Mầm thức dậy giữa đống rác; mỗi tinh linh được cứu đều nói chuyện với Mầm (Hoa Sen: chữa lành, Gió: không khí, Gấu Rừng: rừng là lá chắn, Tái Chế: vòng tuần hoàn); trang sách cổ Luật Bảo vệ môi trường 2020 ở Cổng Phân Loại; Vua Túi Nilon nói trước trận, gầm lên khi nuốt rác sang pha 2, trăn trối khi thua; cảnh bình minh trên bãi biển, Mầm nhận ra rác không tự mọc ra, rồi bảng tổng kết có nút lên đường sang Màn 2.
-- **Màn 2**: tới rừng, gặp Mẹ Đước (bà kể chuyện rừng, dạy trồng đước, cho trụ mầm; nói chuyện lại thì bà cho thêm trụ mầm khi sắp hết và kể chuyện khác), cảnh thấy lạch nước tù, Lưới Ma Khổng Lồ kể nỗi đau của tấm lưới bị bỏ, cá cua thoát ra khi nó buông.
 - Nội dung các cảnh ở `js/cot_truyen.js`, cách chạy cảnh ở `js/hoi_thoai.js`. Cảnh tự chạy khi tới gần một chỗ trong phòng khai báo bằng `story` trong file màn.
-
-## Màn 2: Rừng Ngập Mặn
-
-Mở sau khi hạ Vua Túi Nilon. Rừng ngập mặn bị chặt làm đầm nuôi tôm, nước mặn tràn vào đất liền.
-
-- **10 phòng**: Bến Đước (Trạm), Bờ bao đầm tôm, Rừng chết, Nhà Mẹ Đước (Trạm), Lạch nước, Hang rễ, Đầm bỏ hoang, Rặng bần (nhánh phụ phía trên Rừng chết), Cửa rừng (Trạm), Hang Lưới Ma.
-- **Trồng đước mở lối**: học từ Mẹ Đước, cắm trụ mầm ở bãi bồi, đước lớn thì rễ vươn ra bắc thành cầu qua nước hoặc lên chỗ cao. Đầm bỏ hoang có ba bãi bồi, rễ đước nối các gò đất thành đường qua đầm.
-- **Nước ngập**: rơi xuống là mất máu, Xuồng Phao không đi được. Ở Lạch nước, rác bịt kín cống làm nước tù đọng: đứng lên đống rác, đập xuống (Gấu Rừng) để phá cống, nước rút ra biển, lộ lối xuống Hang rễ. Nước đầm đục lúc đầu, trong dần khi rừng sạch và hồi sinh; lòng hồ có bờ bùn dốc thoai thoải.
-- **Lưới ma giăng**: tấm lưới chắn lối (có cá mắc kẹt), chém 3 nhát thì đứt cả tấm, con vật bị mắc được thả ra.
-- **Quái mới**: Hộp Xốp (chém vỡ thì tách thành hai Mảnh Xốp nhỏ). **Mini-boss Lưới Ma Khổng Lồ** (22 khung hoạt ảnh cho 6 động tác): lượn trên đầu, quăng lưới (trúng thì bị quấn, bấm chém hoặc nhảy liên tục để vùng ra), lao chéo xuống, sập lưới khi Mầm đứng dưới bụng, gọi Lưới Ma nhỏ; còn nửa máu thì quăng hai tấm lưới lệch nhịp. Cách đánh xem mục "Đánh boss".
-- **Loài vật quay về**: Cá thòi lòi (3 cây đước trưởng thành, Đầm bỏ hoang sạch rác), Đom đóm (2 cây bần trưởng thành, Rặng bần sạch rác), Cò trắng (Nhà Mẹ Đước sạch rác, cả khu rừng sạch 70%).
-- 4 Mảnh Lá, 2 trang nhật ký (Sổ tay người nuôi tôm, Sổ tay Mẹ Đước), thẻ kiến thức về rừng ngập mặn.
-
-## Đánh boss
-
-Boss không thắng được bằng cách đứng sát chém cho tới khi một bên hết máu. Phải đọc chiêu, né, rồi đánh đúng lúc. Các con số dưới đây là ở mức **Thường**; mức khó khác chỉ đổi sát thương, tốc độ, số lá mất và thời gian bất tử (xem mục "Mức độ khó").
-
-- **Giáp và sơ hở.** Lúc boss thủ thế, chém trúng chỉ gây 40% sát thương, tia lửa xám, chữ "Giáp", được ít năng lượng. Khi boss **sơ hở** (viền vàng, lấp lánh, chữ "Sơ hở!"), đòn đánh ×1,5. Đánh lúc sơ hở mạnh gần gấp 4 lúc boss thủ thế.
-- **Sơ hở chỉ đến khi né được.** Đòn của boss trúng Mầm thì chiêu đó không để lộ sơ hở, và sơ hở đang có cũng mất. Ví dụ cú húc trúng Mầm thì boss phanh lại kịp chứ không đâm tường. Đỡ đòn bằng thân rồi phản công không có lời.
-- **Phản đòn.** Túi, lưới boss ném tới: đợi nó tới sát rồi chém một nhát dứt khoát thì nó bay ngược về phía boss. Chém liên tục không ngừng thì chỉ phá được nó.
-- **Lướt né.** Đang lướt mà dính đòn thì xuyên qua, không mất máu, thời gian chậm lại một nhịp, được thêm năng lượng (thưởng tối đa 1 lần mỗi 1,5 giây).
-- **Boss đọc vị.** Boss chọn chiêu theo chỗ Mầm đứng: đứng sát lâu thì bị đòn cận chiến, đứng xa lâu (chỉ bắn ná) hoặc đứng hồi máu thì bị lao tới. Không chiêu nào ra quá 2 lần liền. Đôi khi boss rung người rướn lâu hơn (đòn giả) để không né theo nhịp được. Bị chém dồn 3 nhát (Lưới Ma: 2 nhát) lúc đang thủ thế thì phản công ngay: Cua kẹp càng, Vua nổ túi, Lưới Ma quẫy lưới thành vùng bầu dục quanh mình, rủ xuống tới đất (đứng dưới chém lên cũng dính).
-- **Đòn cùng lúc có giới hạn.** Mỗi boss chỉ có một đợt đòn tầm xa đang bay (túi ném, lưới quăng, mưa túi): đợt trước hết mới ra đợt sau. Tối đa 2 quái con. Cua không đập đất khi sóng chấn cũ còn chạy. Vua có trần chung: túi + quái con + sóng chấn không quá 5 (pha 1), 6 (pha 2). Nhiều nhất cùng lúc, chưa kể thân boss: Cua 2 sóng chấn (pha 2: 4), Vua 5 (pha 2: 6), Lưới Ma 1 tấm lưới + 2 quái con (pha 2: 2 tấm + 2).
-- Mỗi đòn của boss vẫn chỉ mất 1 lá máu. Mỗi chiêu đều có dấu hiệu báo trước: vùng sáng trước mặt Cua, vòng nét đứt quanh Vua và Lưới Ma, cột tím dưới bụng Lưới Ma, bóng tím dưới đất chỗ túi sắp rơi.
-
-| Boss | Chiêu | Sơ hở |
-|---|---|---|
-| Cua Lon Khổng Lồ | Đập càng (sóng chấn hai bên), lấy đà lao ngang, kẹp càng khi Mầm đứng sát. Mai lon đỡ đòn chém ngang và hạt ná phía trước; chém sau lưng 2 nhát là nó quay ngoắt lại kẹp. Còn nửa máu: lao dội tường rồi lao tiếp, đập hai nhịp | Lao đâm tường thì lật ngửa; đập xong càng kẹt dưới cát |
-| Vua Túi Nilon | Ném túi bay đuổi theo, nhảy đập đất (sóng chấn), lấy đà lao ngang, phồng lên nổ túi khi Mầm đứng sát. Pha 2: nhanh hơn, nhả Slime, túi rơi như mưa từ trần, nhảy đập xong có khi lao luôn | Nhảy đập xong lún xuống cát; lao đâm tường thì choáng; túi phản lại trúng Vua là xé ngay 1 lớp túi. Chém xuống trúng vương miện thì giáp không chặn |
-| Lưới Ma Khổng Lồ | Quăng lưới, lao chéo xuống, sập lưới khi Mầm đứng dưới bụng, quẫy lưới khi bị chém dồn 2 nhát, gọi Lưới Ma nhỏ. Pha 2: hai tấm lưới lệch nhịp | Lưới phản lại trúng nó thì nó tự quấn mình rơi xuống đất; lao hụt thì cắm xuống đất kẹt lại |
 
 ## Nhật ký trận boss
 
 Game tự ghi lại mỗi trận boss, từ lúc boss bắt đầu đánh tới khi thắng, thua hoặc rời phòng, để xem lại và tìm chỗ cần chỉnh, cả độ khó của boss lẫn cách chơi.
 
-- **Ghi gì:** hành động của Mầm (chém theo hướng nào, nhảy, lướt, lướt né, bắn ná kèm góc và lực, phản đòn, hồi máu, bị quấn, khiên chặn); từng chiêu boss ra, kể cả đòn giả; mỗi lần boss sơ hở; mỗi lần Mầm mất máu và vì chiêu gì; mỗi đòn trúng boss (vào giáp, lúc sơ hở, phản đòn, vương miện, vỏ đỡ) kèm máu boss còn lại. Đòn chém và đòn trúng nào ra lúc Mầm đang bất tử (vừa lướt né, vừa trúng đòn) thì được đánh dấu. Lướt né ghi rõ né được gì, kể cả khi chỉ là lướt xuyên thân boss lúc nó đứng yên. Cứ 0,1 giây chụp lại chỗ đứng, máu, năng lượng, dáng của cả hai bên (đang chém, lướt, ngắm ná, hồi máu...), cùng túi, lưới, sóng chấn, hạt ná, quái con đang có, đủ để xem lại như phim. Thời gian ghi chính xác tới 0,01 giây. Cuối mỗi trận có phần tổng kết và gợi ý tính sẵn.
-- **Xem lại như phim:** Cài đặt → **Nhật ký trận boss** → **▶ Xem** cạnh mỗi trận, hoặc **📂 Mở file…** để xem file đã tải về.
-  - Trận được dựng lại ngay trong phòng boss bằng chính hình của game: Mầm, boss, túi, lưới, sóng chấn, hạt ná, quái con, số sát thương, chữ "Né!", "Sơ hở!", chớp đỏ khi mất máu, boss gục cuối trận.
+- **Nội dung ghi:** hành động của Mầm và hành động của boss được ghi lại xuyên suốt quá trình. Cứ 0,1 giây chụp lại hình ảnh tĩnh để ghép thành video, xem lại quá trình trò chơi. Thời gian ghi chính xác tới 0,01 giây. Cuối mỗi trận có phần tổng kết và gợi ý tính sẵn.
+- **Video chơi game:** Cài đặt → **Nhật ký trận boss** → **▶ Xem** cạnh mỗi trận, hoặc **📂 Mở file…** để xem file đã tải về.
+  - Trận được dựng lại ngay trong phòng boss bằng chính hình của game.
   - Thanh thời gian có vạch: đỏ là mất máu, vàng là boss sơ hở, xanh là lướt né, tím là sang pha 2. Bấm vào thanh để nhảy tới chỗ đó. Dưới thanh hiện ba việc vừa xảy ra.
   - Phím: Space dừng / chạy tiếp, ← → lùi / tới 5 giây, `,` `.` lùi / tới 0,1 giây, 1 tới 5 đổi tốc độ (¼×, ½×, 1×, 2×, 4×), Esc thoát.
   - Trong lúc xem, game thật đứng yên và không lưu gì; thoát ra là về đúng chỗ cũ. Đang đánh boss thì phải xong trận mới xem được.
   - File ghi trước bản này (chụp 5 lần mỗi giây, không có đạn) vẫn xem được, chỉ thô hơn.
-- **Lấy file:** Cài đặt → **Nhật ký trận boss**. Game giữ 10 trận gần nhất, mỗi trận có nút **Tải** (file JSON), thêm nút **Tải tất cả**. Bật **Tự tải file sau mỗi trận** thì trận nào xong cũng tự tải về. Mã gian lận `nhatky` tải trận gần nhất, `nhatky tatca` tải cả 10 trận.
+- **Lấy file:** Cài đặt → **Nhật ký trận boss**. Game giữ 10 trận gần nhất, mỗi trận có nút **Tải** (file JSON), thêm nút **Tải tất cả**. Bật **Tự tải file sau mỗi trận**, trận nào xong sẽ tự tải về. Mã gian lận `nhatky` tải trận gần nhất, `nhatky tatca` tải cả 10 trận.
 - **Đọc file:** `node kiem_tra/phan_tich_tran.js <file hoặc thư mục>` in cho từng trận:
-  - trang bị, hành động, tỉ lệ chém trúng boss;
-  - sát thương theo kiểu đòn, mất máu vì chiêu nào (tách riêng pha 2);
-  - bảng chiêu boss: số lần ra, số lần đòn giả, Mầm mất bao nhiêu lá trong lúc boss ra chiêu đó;
-  - sơ hở có tận dụng không, phản xạ nhanh hay chậm;
-  - lướt né bao nhiêu lần, bao nhiêu lần chỉ là lướt xuyên thân boss, trúng boss bao nhiêu đòn lúc đang bất tử;
-  - diễn biến chính theo từng giây, gợi ý.
+  - Trang bị, hành động, tỉ lệ chém trúng boss;
+  - Sát thương theo kiểu đòn, mất máu vì chiêu nào (tách riêng pha 2);
+  - Bảng chiêu boss: số lần ra, số lần đòn giả, Mầm mất bao nhiêu lá trong lúc boss ra chiêu đó;
+  - Sơ hở có tận dụng không, phản xạ nhanh hay chậm;
+  - Lướt né bao nhiêu lần, bao nhiêu lần chỉ là lướt xuyên thân boss, trúng boss bao nhiêu đòn lúc đang bất tử;
+  - Diễn biến chính theo từng giây, gợi ý.
 
   Nhiều trận thì in thêm bảng gộp theo boss. Thêm `--chitiet` để in đủ mọi sự kiện.
-- Nhật ký chỉ nằm trong bộ nhớ trình duyệt, riêng từng tài khoản, không gửi đi đâu.
+- Nhật ký chỉ nằm trong bộ nhớ trình duyệt của riêng từng tài khoản.
 
 ## Bản đồ thế giới và đi lại giữa các màn
 
@@ -464,7 +407,7 @@ Menu tạm dừng → **🌏 Thế giới**: bản đồ vẽ tay cả 8 màn th
 
 ## Web, tài khoản và thống kê
 
-Web gồm các trang tĩnh, chạy trên GitHub Pages, không cần build:
+Web gồm các trang tĩnh, chạy trên GitHub Pages:
 
 | Trang | Nội dung |
 |---|---|
@@ -474,7 +417,7 @@ Web gồm các trang tĩnh, chạy trên GitHub Pages, không cần build:
 | `thong-ke.html` | Khách: số liệu trên máy. Học sinh: độ chính xác minigame, tỉ lệ trồng cây, điểm Flashcard, so với trung bình lớp. Giáo viên: quản lý lớp, phân tích, AI tóm tắt tiếng Việt, xuất `.xlsx` / `.pdf` |
 | `dang-nhap.html` | Học sinh: mã lớp + tên đăng nhập + mật khẩu (giáo viên tạo hộ). Giáo viên: email |
 
-- Style riêng ở `css/web.css`, mã ở `js/web/`. Ảnh web (khung truyện WebP, ảnh trang Giới thiệu, logo) ở `assets/web/`.
+- Nhóm tự thiết kế `css/web.css`, mã ở `js/web/`. Ảnh web (khung truyện WebP, ảnh trang Giới thiệu, logo) ở `assets/web/`.
 - **Mỗi tài khoản một tiến trình.** Save game lưu ở `localStorage['hoi-sinh-xanh-v2@<id tài khoản>']`, kết quả học tập ở `localStorage['hoi-sinh-xanh-hoc-tap@<id tài khoản>']`; chơi khách dùng khoá không có phần `@<id>`. Vì vậy tiến trình chơi khách trên máy không tự chuyển sang tài khoản nào, và hai bạn dùng chung máy không ghi đè save của nhau. Nếu đổi tài khoản ở thẻ khác khi game đang mở, game lưu rồi tải lại theo tài khoản mới.
 - **Mã save gắn với tài khoản.** Cài đặt → **Xuất mã save** cho mã dạng `HSX2.…` để chuyển tiến trình sang máy khác. Mã chỉ nhập được vào đúng tài khoản đã xuất; mã xuất khi chơi khách chỉ nhập được khi chơi khách; mã bị sửa tay sẽ báo hỏng. Đây là cách chống chia save trong lớp, không phải mã hoá an ninh cao.
 - Khi học sinh đã đăng nhập, `js/web/dong_bo.js` gửi kết quả học tập lên Supabase; mất mạng thì giữ lại gửi sau.
@@ -492,14 +435,14 @@ Web gồm các trang tĩnh, chạy trên GitHub Pages, không cần build:
 - `node kiem_tra/tao_manifest.js`: tạo lại `assets/manifest.js` (danh sách ảnh có thật) sau khi thêm hoặc xoá ảnh.
 - `kiem_tra/thu_trong_trang.js`: bộ thử chạy trong trang game (mô phỏng từng bước vật lý). Hướng dẫn nạp ở đầu file. Nếu đang bật mã gian lận thì gõ `tat` trước khi chạy.
 - `kiem_tra/thu_boss.js`: thử độ khó boss bằng hai con bot chạy trong trang game. `THU_BOSS.dungChem` chỉ đứng sát chém, hồi máu khi đủ năng lượng, không bao giờ né. `THU_BOSS.kheo` giữ khoảng cách, nhảy qua sóng chấn, lướt xuyên cú lao, phản đòn, đánh Slime, chỉ dồn đòn lúc boss sơ hở. Gọi `THU_BOSS.tatCa(bậc Vợt, số lá thêm, số trận, THU_BOSS.kheo)`. Lần thử gần nhất (mức Thường):
-  - bot đứng sát chém với Vợt Thô, 5 lá thắng 0/12 trận; với Vợt Sạch, 6 lá cũng 0/12;
-  - bot đứng sát chém với trang bị mạnh nhất đạt được trong game (Vợt Tinh khiết, 7 lá, vì cả game chỉ có 8 Mảnh Lá): Cua 0/8, Vua 2/8, Lưới Ma 7/16. Những trận thắng Lưới Ma, bot mất 7 đến 11 lá và phải hồi máu 3 đến 6 lần;
-  - bot chơi khéo với Vợt Thô, 5 lá thắng 12/12 (Cua 35–45 giây, Vua 70–100 giây, Lưới Ma 26–35 giây).
+  - Bot đứng sát chém với Vợt Thô, 5 lá thắng 0/12 trận; với Vợt Sạch, 6 lá cũng 0/12;
+  - Bot đứng sát chém với trang bị mạnh nhất đạt được trong game (Vợt Tinh khiết, 7 lá, vì cả game chỉ có 8 Mảnh Lá): Cua 0/8, Vua 2/8, Lưới Ma 7/16. Những trận thắng Lưới Ma, bot mất 7 đến 11 lá và phải hồi máu 3 đến 6 lần;
+  - Bot chơi khéo với Vợt Thô, 5 lá thắng 12/12 (Cua 35–45 giây, Vua 70–100 giây, Lưới Ma 26–35 giây).
 
   Chạy lại khi chỉnh boss. Bot ghi đè save của trang đang mở, thử xong thì tải lại trang. Trận của bot cũng được ghi vào nhật ký trận boss, đọc bằng `kiem_tra/phan_tich_tran.js` để xem bot thắng thua vì đâu.
 - `kiem_tra/phan_tich_tran.js`: đọc file nhật ký trận boss, xem mục "Nhật ký trận boss".
 
-## Mã gian lận (để thử nhanh)
+## Mã gian lận
 
 Mở ô gõ mã:
 - **Máy tính:** nhấn phím **`** (cạnh số 1), gõ mã rồi Enter. Esc để đóng. Game tạm dừng khi ô đang mở.
